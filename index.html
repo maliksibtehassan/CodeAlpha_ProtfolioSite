@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Web & Database Management Intern</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">DevPortfolio</div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Hi, I'm a <span class="highlight">Web Developer & Database Management Intern</span></h1>
+            <p>Building high-performance backend logic, secure databases, and fully responsive user interfaces.</p>
+            <a href="#projects" class="hero-btn">View My Work</a>
+        </div>
+    </section>
+
+    <section id="about" class="section-container">
+        <h2>About Me</h2>
+        <div class="section-line"></div>
+        <p class="about-text">
+            I am a dedicated Computer Science student specializing in building structured, scalable database-driven web applications. 
+            With solid expertise in schema optimization, writing optimized stored queries, and building responsive dynamic components, 
+            I look forward to resolving challenging computational tasks during practical developer workflows.
+        </p>
+    </section>
+
+    <section id="skills" class="section-container alt-bg">
+        <h2>Skills & Technologies</h2>
+        <div class="section-line"></div>
+        <div class="skills-grid">
+            <div class="skill-card"><h3>Frontend</h3><p>HTML5, CSS3, JavaScript, jQuery, Bootstrap 5</p></div>
+            <div class="skill-card"><h3>Backend</h3><p>PHP, Node.js Core, REST APIs</p></div>
+            <div class="skill-card"><h3>Databases</h3><p>MySQL, SQL Server, SQLite, Database Normalization</p></div>
+            <div class="skill-card"><h3>Core Concepts</h3><p>SQL Triggers, Stored Procedures, ACID Transactions, Views</p></div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-container">
+        <h2>Featured Projects</h2>
+        <div class="section-line"></div>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Bookshop Management System</h3>
+                <p>An administrative software platform implementing core engineering principles including full dataset Isolation levels, relational views, and automated integrity constraints.</p>
+                <span class="tech-tag">MySQL</span> <span class="tech-tag">PHP</span>
+            </div>
+            <div class="project-card">
+                <h3>Online Digital Product Platform</h3>
+                <p>An architectural structure managing the checkout pipelines, asset classification schema, and client rendering layouts for premium items.</p>
+                <span class="tech-tag">Full Stack</span> <span class="tech-tag">Bootstrap 5</span>
+            </div>
+            <div class="project-card">
+                <h3>AI Attendance Management System</h3>
+                <p>A proposed smart workspace monitoring tracking platform integration that combines face validation tools with dynamic database management schemas.</p>
+                <span class="tech-tag">OpenCV</span> <span class="tech-tag">Python Backend</span>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section-container alt-bg">
+        <h2>Get In Touch</h2>
+        <div class="section-line"></div>
+        <p>Are you looking for an efficient intern ready to build web features and scale clean databases?</p>
+        <div class="contact-links">
+            <a href="mailto:services@codealpha.tech" class="contact-btn">Email Me</a>
+            <a href="https://github.com" target="_blank" class="contact-btn github">GitHub Profile</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Professional Intern Portfolio. Crafted for CodeAlpha Internship Submissions.</p>
+    </footer>
+
+    <script>
+        // Smooth scrolling initialization for links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
